@@ -28,7 +28,7 @@ python -m pip install statsmodels spreg mgwr
 - 책의 Step 2에서 `Chicago_crime_num.shp`를 먼저 만듭니다.
 - 코드의 `실행파일주소`를 자신의 폴더 경로로 바꿉니다.
 - `2_Getis_Ord_Gi.py`는 `1_Morans_I.py`를 실행한 같은 콘솔에서 이어서 실행합니다.
-- 결과: Moran's I 0.4306, Hotspot 106개, Coldspot 109개, Not Significant 580개
+- 결과: Moran's I 0.4196, Hotspot 126개, Coldspot 116개, Not Significant 549개
 
 ## 11장: 가중치를 바꾸는 자동화 (`ch11`)
 
